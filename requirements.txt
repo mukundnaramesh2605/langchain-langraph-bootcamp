@@ -14,7 +14,7 @@ pymupdf
 sentence-transformers
 langchain-ollama
 faiss-cpu
-langchain-pinecone
+langchain-pinecone==0.2.13
 youtube_search
 PyPDF2
 wikipedia-api
