@@ -18,3 +18,5 @@ langchain-pinecone==0.2.13
 youtube_search
 PyPDF2
 wikipedia-api
+pageindex
+matplotlib
